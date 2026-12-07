@@ -109,16 +109,7 @@ These experiences strengthened my teamwork, communication, collaboration and abi
 
 ---
 
-## 📊 06. GitHub Activity
 
-<p align="center">
-  <img width="49%" src="https://github-readme-stats.vercel.app/api?username=Yaminikanojiya&show_icons=true&theme=tokyonight&hide_border=true" />
-  <img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Yaminikanojiya&layout=compact&theme=tokyonight&hide_border=true" />
-</p>
-
-<p align="center">
-  <img width="70%" src="https://streak-stats.demolab.com?user=Yaminikanojiya&theme=tokyonight&hide_border=true" />
-</p>
 
 ---
 
