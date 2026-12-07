@@ -108,18 +108,37 @@ These experiences strengthened my teamwork, communication, collaboration and abi
 ## 🌐 Let's Connect
 
 <p align="center">
-  <a href="https://www.linkedin.com/in/yamini-kanojia-579b55368">
-    <img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
-  </a>
-  <a href="mailto:ykanojiya330@gmail.com">
-    <img src="https://img.shields.io/badge/Email-Contact-EA4335?style=for-the-badge&logo=gmail&logoColor=white" />
-  </a>
-  <a href="https://github.com/Yaminikanojiya">
-    <img src="https://img.shields.io/badge/GitHub-Follow-181717?style=for-the-badge&logo=github&logoColor=white" />
-  </a>
+  <i>Have an idea, opportunity or just want to talk tech? Let's connect!</i>
 </p>
 
+<table align="center">
+  <tr>
+    <td align="center" width="170">
+      <a href="https://www.linkedin.com/in/yamini-kanojia-579b55368">
+        <img src="https://img.shields.io/badge/LINKEDIN-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
+        <br />
+        <sub><b>Professional Network</b></sub>
+      </a>
+    </td>
+    <td align="center" width="170">
+      <a href="mailto:ykanojiya330@gmail.com">
+        <img src="https://img.shields.io/badge/EMAIL-EA4335?style=for-the-badge&logo=gmail&logoColor=white" />
+        <br />
+        <sub><b>Drop Me a Message</b></sub>
+      </a>
+    </td>
+    <td align="center" width="170">
+      <a href="https://github.com/Yaminikanojiya">
+        <img src="https://img.shields.io/badge/GITHUB-181717?style=for-the-badge&logo=github&logoColor=white" />
+        <br />
+        <sub><b>Explore My Work</b></sub>
+      </a>
+    </td>
+  </tr>
+</table>
+
 <p align="center">
+  <br />
   <i>"Curiosity starts the journey. Consistency builds the result."</i>
 </p>
 
