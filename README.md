@@ -101,7 +101,6 @@ My learning journey also extends beyond technical skills.
 
 These experiences strengthened my teamwork, communication, collaboration and ability to work under pressure.
 
-
 ## 🌐 Let's Connect
 
 <p align="center">
@@ -135,10 +134,5 @@ These experiences strengthened my teamwork, communication, collaboration and abi
 </table>
 
 <p align="center">
-  <br />
-  <i>"Curiosity starts the journey. Consistency builds the result."</i>
-</p>
-
-<p align="center">
-  <img src="https://komarev.com/ghpvc/?username=Yaminikanojiya&style=flat-square&color=6366F1&label=PROFILE+VIEWS" />
+  <i>Curiosity starts the journey. Consistency builds the result.</i>
 </p>
