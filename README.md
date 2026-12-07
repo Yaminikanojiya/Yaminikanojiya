@@ -102,9 +102,6 @@ My learning journey also extends beyond technical skills.
 These experiences strengthened my teamwork, communication, collaboration and ability to work under pressure.
 
 
-
----
-
 ## 🌐 Let's Connect
 
 <p align="center">
