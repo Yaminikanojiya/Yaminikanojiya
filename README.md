@@ -1,74 +1,103 @@
-# 👩🏻‍💻 Yamini Kanojiya
+\<!-- Replace this image path after uploading the GIF to your repository -->
 
-\<p align="center">   \<img src="[https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=23&duration=3000&pause=1000&color=7C83FD&center=true&vCenter=true&width=650&lines=Building+Ideas+Into+Reality;Software+Development+Enthusiast;Exploring+Frontend+%26+AI+Technologies;Learning.+Building.+Improving](https://readme-typing-svg.demolab.com?font=Fira+Code\&weight=600\&size=23\&duration=3000\&pause=1000\&color=7C83FD\&center=true\&vCenter=true\&width=650\&lines=Building+Ideas+Into+Reality;Software+Development+Enthusiast;Exploring+Frontend+%26+AI+Technologies;Learning.+Building.+Improving)." alt="Typing SVG" /> \</p>
+\<p align="center">   \<img src="./assets/yamini-github-banner.gif" width="100%" alt="Yamini Kanojiya - Software Developer and AI Enthusiast" /> \</p>
 
-\<p align="center">   \<img src="[https://img.shields.io/badge/Computer%20Science-Graduate-6C63FF?style=for-the-badge](https://img.shields.io/badge/Computer%20Science-Graduate-6C63FF?style=for-the-badge)" />   \<img src="[https://img.shields.io/badge/Status-Open%20to%20Opportunities-22C55E?style=for-the-badge](https://img.shields.io/badge/Status-Open%20to%20Opportunities-22C55E?style=for-the-badge)" />   \<img src="[https://img.shields.io/badge/Location-India-2563EB?style=for-the-badge](https://img.shields.io/badge/Location-India-2563EB?style=for-the-badge)" /> \</p>
+\<h3 align="center">   Software Developer \&nbsp;|\&nbsp; AI Enthusiast \&nbsp;|\&nbsp; Problem Solver \</h3>
+
+\<p align="center">   \<img src="[https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=18&duration=3000&pause=1000&color=818CF8&center=true&vCenter=true&width=650&lines=Turning+ideas+into+working+applications;Exploring+the+intersection+of+Software+%26+AI;Learning+by+building+real-world+projects;One+commit+at+a+time](https://readme-typing-svg.demolab.com?font=Fira+Code\&weight=500\&size=18\&duration=3000\&pause=1000\&color=818CF8\&center=true\&vCenter=true\&width=650\&lines=Turning+ideas+into+working+applications;Exploring+the+intersection+of+Software+%26+AI;Learning+by+building+real-world+projects;One+commit+at+a+time)." alt="Typing animation" /> \</p>
+
+\<p align="center">   \<img src="[https://img.shields.io/badge/Computer%20Science-Graduate-6366F1?style=for-the-badge](https://img.shields.io/badge/Computer%20Science-Graduate-6366F1?style=for-the-badge)" />   \<img src="[https://img.shields.io/badge/Focus-Software%20%26%20AI-8B5CF6?style=for-the-badge](https://img.shields.io/badge/Focus-Software%20%26%20AI-8B5CF6?style=for-the-badge)" />   \<img src="[https://img.shields.io/badge/Open%20To-Opportunities-16A34A?style=for-the-badge](https://img.shields.io/badge/Open%20To-Opportunities-16A34A?style=for-the-badge)" /> \</p>
 
 ---
 
-### ✦ Beyond the Code
+## ✦ 01. A Little About My World
 
-I'm a Computer Science graduate who enjoys exploring how technology can turn everyday problems into practical solutions.
+I see software development as more than writing code — it's about understanding problems, connecting ideas and creating solutions that make a difference.
 
-My interests lie in frontend development, software engineering and AI-powered applications. I enjoy experimenting with new tools, understanding how systems work behind the scenes and turning ideas into functional projects.
+I'm a Computer Science graduate exploring the world of software engineering and artificial intelligence.
 
-I believe in learning by building, breaking things, debugging them and making them better.
+My journey involves experimenting with frontend technologies, understanding backend communication, exploring AI-powered applications and continuously improving my development fundamentals.
 
-```javascript
-const yamini = {
-    role: "Aspiring Software Developer",
-    education: "BSc Computer Science",
-    interests: [
-        "Frontend Development",
-        "Software Engineering",
-        "Artificial Intelligence"
-    ],
-    languages: ["JavaScript", "Python", "SQL"],
-    currentlyLearning: [
-        "React.js",
-        "Advanced JavaScript",
-        "Problem Solving"
-    ],
-    mindset: "Learn → Build → Debug → Improve"
-};
-```
+I enjoy the process behind building something: the planning, the debugging, the unexpected errors and finally seeing an idea come to life.
 
-### ⚡ Technology Arsenal
+**My development philosophy:**
 
-**Languages & Core Technologies**
+> Don't just consume technology. Understand it, experiment with it and build something meaningful with it.
+
+## ⚡ 02. My Developer Toolkit
+
+**Languages & Web Technologies**
 
 \<p>   \<img src="[https://skillicons.dev/icons?i=html,css,js,python,mysql](https://skillicons.dev/icons?i=html,css,js,python,mysql)" /> \</p>
 
-**Frameworks & Tools**
+**Frameworks & Development Tools**
 
 \<p>   \<img src="[https://skillicons.dev/icons?i=react,vite,flask,git,github,vscode](https://skillicons.dev/icons?i=react,vite,flask,git,github,vscode)" /> \</p>
 
-### 🚀 What I'm Building
+**Areas of Exploration**
 
-| Project                | What I'm Exploring                                       |
-| ---------------------- | -------------------------------------------------------- |
-| Habit Tracker          | React, state management, date logic and streak analytics |
-| Nexora iPhone Showcase | Interactive frontend design and animations               |
-| Personal Portfolio     | HTML, CSS and JavaScript                                 |
+- Software Development & Frontend Engineering
+- REST APIs and Backend Integration
+- Artificial Intelligence & Generative AI
+- Retrieval-Augmented Generation (RAG)
+- Data Handling and SQL
 
-### 🧠 Currently Exploring
+## 🚀 03. Things I've Been Building
 
-- Writing cleaner and reusable JavaScript.
-- Building interactive applications with React.
-- Understanding APIs and backend communication.
-- Improving problem-solving and development fundamentals.
-- Exploring AI-powered software applications.
+I believe projects are the best way to turn technical knowledge into practical experience.
 
-### 📈 GitHub Activity
+| Project                | The idea behind it                                                                                 |
+| ---------------------- | -------------------------------------------------------------------------------------------------- |
+| Habit Tracker          | A React application exploring habit consistency, date logic and streak analytics                   |
+| Nexora iPhone Showcase | An interactive product showcase exploring frontend animations and modern UI                        |
+| Swaastha Shayak        | An AI-assisted rural healthcare concept with dashboards, consultations and health support features |
+| Personal Portfolio     | A responsive personal website built using HTML, CSS and JavaScript                                 |
 
-\<p align="center">   \<img src="[https://github-readme-stats.vercel.app/api?username=Yaminikanojiya&show_icons=true&theme=tokyonight&hide_border=true&count_private=true](https://github-readme-stats.vercel.app/api?username=Yaminikanojiya\&show_icons=true\&theme=tokyonight\&hide_border=true\&count_private=true)" height="165" />   \<img src="[https://github-readme-stats.vercel.app/api/top-langs/?username=Yaminikanojiya&layout=compact&theme=tokyonight&hide_border=true](https://github-readme-stats.vercel.app/api/top-langs/?username=Yaminikanojiya\&layout=compact\&theme=tokyonight\&hide_border=true)" height="165" /> \</p>
+## 🧠 04. Currently In My Learning Lab
 
-\<p align="center">   \<img src="[https://streak-stats.demolab.com?user=Yaminikanojiya&theme=tokyonight&hide_border=true](https://streak-stats.demolab.com?user=Yaminikanojiya\&theme=tokyonight\&hide_border=true)" /> \</p>
+```javascript
+const learningJourney = {
+    exploring: [
+        "Advanced JavaScript",
+        "React.js",
+        "REST API Integration",
+        "AI-powered Applications"
+    ],
 
-### 🤝 Let's Connect
+    improving: [
+        "Problem Solving",
+        "Writing Clean Code",
+        "Application Architecture"
+    ],
 
-\<p align="center">   \<a href="[https://github.com/Yaminikanojiya](https://github.com/Yaminikanojiya)">     \<img src="[https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white](https://img.shields.io/badge/GitHub-181717?style=for-the-badge\&logo=github\&logoColor=white)" />   \</a>   \<a href="[https://www.linkedin.com/](https://www.linkedin.com/)">     \<img src="[https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge\&logo=linkedin\&logoColor=white)" />   \</a> \</p>
+    nextGoal: "Build software that solves real problems"
+};
+```
 
-\<p align="center">   \<i>"Great things are built one commit at a time."\</i> \</p>
+## 🏆 05. Beyond Development
 
-\<p align="center">   \<img src="[https://komarev.com/ghpvc/?username=Yaminikanojiya&style=flat-square&color=6C63FF](https://komarev.com/ghpvc/?username=Yaminikanojiya\&style=flat-square\&color=6C63FF)" alt="Profile views" /> \</p>
+Technology isn't the only place where I've learned to grow.
+
+- **Code Cubicle 5.0:** Finalist in a competitive hackathon.
+- **Avishkar:** Selected at the zonal level and district runner-up in a poster presentation.
+- **SRPS:** Runner-up in a research paper presentation.
+
+These experiences helped me develop collaboration, communication, presentation and problem-solving skills.
+
+## 📊 06. My GitHub Footprint
+
+\<p align="center">   \<img width="49%" src="[https://github-readme-stats.vercel.app/api?username=Yaminikanojiya&show_icons=true&theme=tokyonight&hide_border=true](https://github-readme-stats.vercel.app/api?username=Yaminikanojiya\&show_icons=true\&theme=tokyonight\&hide_border=true)" />   \<img width="49%" src="[https://github-readme-stats.vercel.app/api/top-langs/?username=Yaminikanojiya&layout=compact&theme=tokyonight&hide_border=true](https://github-readme-stats.vercel.app/api/top-langs/?username=Yaminikanojiya\&layout=compact\&theme=tokyonight\&hide_border=true)" /> \</p>
+
+\<p align="center">   \<img width="70%" src="[https://streak-stats.demolab.com?user=Yaminikanojiya&theme=tokyonight&hide_border=true](https://streak-stats.demolab.com?user=Yaminikanojiya\&theme=tokyonight\&hide_border=true)" /> \</p>
+
+## 🌐 07. Let's Connect
+
+I'm always interested in connecting with people who enjoy technology, exchanging ideas and building meaningful things.
+
+\<p align="center">   \<a href="[https://www.linkedin.com/in/yamini-kanojia-579b55368](https://www.linkedin.com/in/yamini-kanojia-579b55368)">     \<img src="[https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge\&logo=linkedin\&logoColor=white)" />   \</a>   \<a href="mailto\:ykanojiya330\@gmail.com">     \<img src="[https://img.shields.io/badge/Email-Say%20Hello-EA4335?style=for-the-badge&logo=gmail&logoColor=white](https://img.shields.io/badge/Email-Say%20Hello-EA4335?style=for-the-badge\&logo=gmail\&logoColor=white)" />   \</a>   \<a href="[https://github.com/Yaminikanojiya](https://github.com/Yaminikanojiya)">     \<img src="[https://img.shields.io/badge/GitHub-Follow-181717?style=for-the-badge&logo=github&logoColor=white](https://img.shields.io/badge/GitHub-Follow-181717?style=for-the-badge\&logo=github\&logoColor=white)" />   \</a> \</p>
+
+---
+
+\<p align="center">   \<i>"Curiosity starts the journey. Consistency builds the result."\</i> \</p>
+
+\<p align="center">   \<img src="[https://komarev.com/ghpvc/?username=Yaminikanojiya&style=flat-square&color=6366F1&label=PROFILE+VIEWS](https://komarev.com/ghpvc/?username=Yaminikanojiya\&style=flat-square\&color=6366F1\&label=PROFILE+VIEWS)" /> \</p>
