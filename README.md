@@ -70,20 +70,25 @@ const yamini = {
     role: "Software Developer + AI Enthusiast",
 
     exploring: [
-        "Advanced JavaScript",
-        "React.js",
-        "REST API Integration",
-        "AI-powered Applications"
+        "Large Language Models (LLMs)",
+        "Generative AI (GenAI)",
+        "Agentic AI & AI Agents",
+        "Retrieval-Augmented Generation (RAG)",
+        "Data Analytics & Visualization",
+        "Prompt Engineering"
     ],
 
-    improving: [
-        "Problem Solving",
-        "Clean Code",
-        "Application Architecture"
+    developingSkills: [
+        "LLM Application Development",
+        "AI Agent Workflows",
+        "Data Analysis & Insights",
+        "Python & SQL",
+        "Problem Solving"
     ],
 
-    mindset: "Always curious. Always building."
+    mindset: "Learn. Experiment. Build. Evolve."
 };
+```
 ```
 
 ## 🏆 05. Beyond Development
