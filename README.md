@@ -1,8 +1,7 @@
-![Yamini Kanojiya — Software Developer & AI Enthusiast](./assets/yamini-github-banner.gif)
 
-<p align="center">
-  <b>SOFTWARE DEVELOPER</b> &nbsp; | &nbsp; <b>AI ENTHUSIAST</b> &nbsp; | &nbsp; <b>PROBLEM SOLVER</b>
-</p>
+![Yamini Kanojiya - Software Developer & AI Enthusiast](./yamini-github-banner.gif)
+
+<h3 align="center">SOFTWARE DEVELOPER | AI ENTHUSIAST | PROBLEM SOLVER</h3>
 
 <p align="center">
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=18&duration=3000&pause=1000&color=818CF8&center=true&vCenter=true&width=650&lines=Turning+ideas+into+working+applications;Exploring+Software+%26+Artificial+Intelligence;Learning+by+building+real-world+projects;One+commit+at+a+time." alt="Typing animation" />
@@ -24,23 +23,25 @@ I'm a Computer Science graduate interested in software engineering, frontend dev
 
 I enjoy experimenting with technologies, understanding how applications work behind the scenes and turning ideas into functional products.
 
-My approach is simple:
+**My approach is simple:**
 
 **Explore → Experiment → Build → Debug → Improve**
 
 > Don't just consume technology. Understand it, experiment with it and build something meaningful.
 
+---
+
 ## ⚡ 02. My Technology Stack
 
 **Languages & Web Technologies**
 
-<p>
+<p align="left">
   <img src="https://skillicons.dev/icons?i=html,css,js,python,mysql" />
 </p>
 
 **Frameworks & Development Tools**
 
-<p>
+<p align="left">
   <img src="https://skillicons.dev/icons?i=react,vite,flask,git,github,vscode" />
 </p>
 
@@ -52,6 +53,8 @@ My approach is simple:
 - Retrieval-Augmented Generation (RAG)
 - Database Management & SQL
 
+---
+
 ## 🚀 03. Projects & Experiments
 
 I believe the best way to understand technology is to build with it.
@@ -62,6 +65,8 @@ I believe the best way to understand technology is to build with it.
 | Nexora iPhone Showcase | Interactive UI, product presentation and frontend animations |
 | Swaastha Shayak | AI-assisted healthcare, dashboards and digital health support |
 | Personal Portfolio | Responsive web development using HTML, CSS and JavaScript |
+
+---
 
 ## 🧠 04. Currently in My Learning Lab
 
@@ -89,7 +94,8 @@ const yamini = {
     mindset: "Learn. Experiment. Build. Evolve."
 };
 ```
-```
+
+---
 
 ## 🏆 05. Beyond Development
 
@@ -101,10 +107,25 @@ My learning journey also extends beyond technical skills.
 
 These experiences strengthened my teamwork, communication, collaboration and ability to work under pressure.
 
+---
+
+## 📊 06. GitHub Activity
+
+<p align="center">
+  <img width="49%" src="https://github-readme-stats.vercel.app/api?username=Yaminikanojiya&show_icons=true&theme=tokyonight&hide_border=true" />
+  <img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Yaminikanojiya&layout=compact&theme=tokyonight&hide_border=true" />
+</p>
+
+<p align="center">
+  <img width="70%" src="https://streak-stats.demolab.com?user=Yaminikanojiya&theme=tokyonight&hide_border=true" />
+</p>
+
+---
+
 ## 🌐 Let's Connect
 
 <p align="center">
-  <i>Have an idea, opportunity or just want to talk tech? Let's connect!</i>
+  Have an idea, opportunity or just want to talk tech? Let's connect!
 </p>
 
 <table align="center">
@@ -113,21 +134,21 @@ These experiences strengthened my teamwork, communication, collaboration and abi
       <a href="https://www.linkedin.com/in/yamini-kanojia-579b55368">
         <img src="https://img.shields.io/badge/LINKEDIN-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
         <br />
-        <sub><b>Professional Network</b></sub>
+        <b>Professional Network</b>
       </a>
     </td>
     <td align="center" width="170">
       <a href="mailto:ykanojiya330@gmail.com">
         <img src="https://img.shields.io/badge/EMAIL-EA4335?style=for-the-badge&logo=gmail&logoColor=white" />
         <br />
-        <sub><b>Drop Me a Message</b></sub>
+        <b>Drop Me a Message</b>
       </a>
     </td>
     <td align="center" width="170">
       <a href="https://github.com/Yaminikanojiya">
         <img src="https://img.shields.io/badge/GITHUB-181717?style=for-the-badge&logo=github&logoColor=white" />
         <br />
-        <sub><b>Explore My Work</b></sub>
+        <b>Explore My Work</b>
       </a>
     </td>
   </tr>
@@ -135,4 +156,8 @@ These experiences strengthened my teamwork, communication, collaboration and abi
 
 <p align="center">
   <i>Curiosity starts the journey. Consistency builds the result.</i>
+</p>
+
+<p align="center">
+  <img src="https://komarev.com/ghpvc/?username=Yaminikanojiya&style=flat-square&color=6366F1&label=PROFILE+VIEWS" />
 </p>
